@@ -6,6 +6,8 @@ JavaScript language
 - ECMAScript 5
 - ECMAScript 6
 - ECMAScript 7
+- Prototypal inheritance tricks
+- Gotchas with closures
 
 Developer tools
 
