@@ -20,3 +20,9 @@ Build tools
 - Intro to Gulp
 - Intro to Broccoli
 - Cross comparison of (Grunt, Gulp, Broccoli)
+- Browserify
+
+Libraries
+- Modernizr overview
+- Intro to Async.js
+- Intro to superagent
