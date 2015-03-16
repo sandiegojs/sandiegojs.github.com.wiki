@@ -44,3 +44,7 @@ Libraries
 - Intro to Async.js
 - Intro to superagent
 - Polymer
+
+Templating
+
+- Dust.js
