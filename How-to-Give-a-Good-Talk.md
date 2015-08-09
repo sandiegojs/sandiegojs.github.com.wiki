@@ -9,7 +9,7 @@ Tips for keeping your lightning talk under 5 minutes:
 - Rehearse your talk a few times and speak slowly while rehearsing
 - Time yourself while rehearsing and make sure you're under 5 minutes
 
-It is okay to read off of your speaker notes.  At least one of our local speakers has given over a dozen lightning talks and still reads off their speaker notes. :+thumbsup:
+It is okay to read off of your speaker notes.  At least one of our local speakers has given over a dozen lightning talks and still reads off their speaker notes. :thumbsup:
 
 Links with advice for giving a good talk:
 - [Tips for Speakers: EuroPython 2015][tips for speakers]
